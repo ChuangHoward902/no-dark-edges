@@ -4,6 +4,8 @@ An SHVI plugin that removes the dark gradient the game draws over the top, botto
 
 > **This repository contains no game files.** You must supply your own copy of the game. Nothing here downloads, extracts or redistributes game content.
 
+> **For GTA VI, story mode only.** Made for the Xbox Series build of Grand Theft Auto VI (version 1.0.2.1) running on PC through a VIctory runtime. Single-player story mode only: do not use it online.
+
 ## Requirements
 
 - Your own copy of the supported Xbox Series build of the game (PE timestamp `1794606036`). The plugin checks the exact code it relies on at startup. With any other build it logs a message and changes nothing.
@@ -79,3 +81,5 @@ The plugin is written to `build\shvi\plugins\no_dark_edges.asi`.
 MIT. See [LICENSE](LICENSE).
 
 This project is not affiliated with or endorsed by the game's publisher or developer.
+
+Grand Theft Auto and GTA VI are trademarks of their respective owners. This project only names the game to say what it works with.
