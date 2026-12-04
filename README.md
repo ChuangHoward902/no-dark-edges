@@ -2,14 +2,16 @@
 
 An SHVI plugin that removes the dark gradient the game draws over the top, bottom and sides of the picture, for a brighter, clearer image.
 
+> **⬇️ Download:** this plugin is in **[GTA6-FOV-Wheel.zip](https://github.com/ChuangHoward902/gta6-fov-wheel/releases/latest)** (with the patched `victory.exe` and the other FOV / wheel plugins). See [gta6-fov-wheel](https://github.com/ChuangHoward902/gta6-fov-wheel#what-to-copy-for-what-you-want) for what to copy.
+
 > **This repository contains no game files.** You must supply your own copy of the game. Nothing here downloads, extracts or redistributes game content.
 
-> **For GTA VI, story mode only.** Made for the Xbox Series build of Grand Theft Auto VI (version 1.0.2.1) running on PC through a VIctory runtime. Single-player story mode only: do not use it online.
+> **For GTA VI, story mode only.** Made for the Xbox Series build of Grand Theft Auto VI (version 1.0.2.1) running on PC through ReVIctory (with the SHVI patch from [gta6-fov-wheel](https://github.com/ChuangHoward902/gta6-fov-wheel)). Single-player story mode only: do not use it online.
 
 ## Requirements
 
 - Your own copy of the supported Xbox Series build of the game (PE timestamp `1794606036`). The plugin checks the exact code it relies on at startup. With any other build it logs a message and changes nothing.
-- A VIctory runtime that supports SHVI hosted start (the `VICTORY_SCRIPTHOOK=1` adapter). Not every VIctory fork has this.
+- ReVIctory with SHVI hosted start (the `VICTORY_SCRIPTHOOK=1` adapter), such as the `victory.exe` in GTA6-FOV-Wheel.zip. Stock ReVIctory, VIctory, victory-amd and Darner do not have it.
 - The SHVI core (`shvi_core.dll`) built from the SHVI SDK by [modpapi](https://github.com/modpapi), installed with its `shvi\plugins\` folder.
 
 ## Tested with
